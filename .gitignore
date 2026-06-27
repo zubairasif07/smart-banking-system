@@ -1,0 +1,32 @@
+# Node modules
+node_modules/
+frontend/node_modules/
+
+# Build output
+dist/
+frontend/dist/
+build/
+
+# Environment files
+.env
+frontend/.env
+backend/.env
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Laravel / PHP
+backend/smartbank-backend/vendor/
+backend/smartbank-backend/storage/logs/
+backend/smartbank-backend/.env
+backend/smartbank-backend/storage/app/public
+backend/smartbank-backend/node_modules/
